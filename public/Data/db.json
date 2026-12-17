@@ -1,0 +1,308 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "HAVIT HV-G92 Gamepad",
+      "price": 120,
+      "oldPrice": 160,
+      "discount": 40,
+      "isNew": false,
+      "rating": 5,
+      "reviews": 88,
+      "category": "Gaming",
+      "section": "flashSales",
+      "colors": [],
+      "images": [
+        "/images/FlashSales/gamepad-1.png",
+        "/images/FlashSales/gamepad-2.png",
+        "/images/FlashSales/gamepad-3.png",
+        "/images/FlashSales/gamepad-4.png"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "AK-900 Wired Keyboard",
+      "price": 960,
+      "oldPrice": 1160,
+      "discount": 35,
+      "isNew": false,
+      "rating": 4,
+      "reviews": 75,
+      "category": "Computers",
+      "section": "flashSales",
+      "colors": [],
+      "images": [
+        "/images/FlashSales/keyboard-1.png",
+        "/images/FlashSales/keyboard-2.png",
+        "/images/FlashSales/keyboard-3.png",
+        "/images/FlashSales/keyboard-4.png"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "IPS LCD Gaming Monitor",
+      "price": 370,
+      "oldPrice": 400,
+      "discount": 30,
+      "isNew": false,
+      "rating": 5,
+      "reviews": 99,
+      "category": "Computers",
+      "section": "flashSales",
+      "colors": [],
+      "images": [
+        "/images/FlashSales/monitor-1.png",
+        "/images/FlashSales/monitor-2.png",
+        "/images/FlashSales/monitor-3.png",
+        "/images/FlashSales/monitor-4.png"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "S-Series Comfort Chair",
+      "price": 375,
+      "oldPrice": 400,
+      "discount": 25,
+      "isNew": false,
+      "rating": 4.5,
+      "reviews": 99,
+      "category": "Furniture",
+      "section": "flashSales",
+      "colors": [],
+      "images": [
+        "/images/FlashSales/chair-1.png",
+        "/images/FlashSales/chair-2.png",
+        "/images/FlashSales/chair-3.png",
+        "/images/FlashSales/chair-4.png"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "The north coat",
+      "price": 260,
+      "oldPrice": 360,
+      "discount": null,
+      "isNew": false,
+      "rating": 5,
+      "reviews": 65,
+      "category": "Fashion",
+      "section": "bestSelling",
+      "colors": [],
+      "images": [
+        "/images/BestSelling/coat-1.png",
+        "/images/BestSelling/coat-2.png",
+        "/images/BestSelling/coat-3.png",
+        "/images/BestSelling/coat-4.png"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Gucci duffle bag",
+      "price": 960,
+      "oldPrice": 1160,
+      "discount": null,
+      "isNew": false,
+      "rating": 4.5,
+      "reviews": 65,
+      "category": "Fashion",
+      "section": "bestSelling",
+      "colors": [],
+      "images": [
+        "/images/BestSelling/bag-1.png",
+        "/images/BestSelling/bag-2.png",
+        "/images/BestSelling/bag-3.png",
+        "/images/BestSelling/bag-4.png"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "RGB liquid CPU Cooler",
+      "price": 160,
+      "oldPrice": 170,
+      "discount": null,
+      "isNew": false,
+      "rating": 4.5,
+      "reviews": 65,
+      "category": "Computers",
+      "section": "bestSelling",
+      "colors": [],
+      "images": [
+        "/images/BestSelling/cooler-1.png",
+        "/images/BestSelling/cooler-2.png",
+        "/images/BestSelling/cooler-3.png",
+        "/images/BestSelling/cooler-4.png"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Small BookSelf",
+      "price": 360,
+      "oldPrice": null,
+      "discount": null,
+      "isNew": false,
+      "rating": 5,
+      "reviews": 65,
+      "category": "Furniture",
+      "section": "bestSelling",
+      "colors": [],
+      "images": [
+        "/images/BestSelling/bookshelf-1.png",
+        "/images/BestSelling/bookshelf-2.png",
+        "/images/BestSelling/bookshelf-3.png",
+        "/images/BestSelling/bookshelf-4.png"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Breed Dry Dog Food",
+      "price": 100,
+      "oldPrice": null,
+      "discount": null,
+      "isNew": false,
+      "rating": 3,
+      "reviews": 35,
+      "category": "Pets",
+      "section": "exploreProducts",
+      "colors": [],
+      "images": [
+        "/images/ExploreProducts/dogfood-1.png",
+        "/images/ExploreProducts/dogfood-2.png",
+        "/images/ExploreProducts/dogfood-3.png",
+        "/images/ExploreProducts/dogfood-4.png"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "CANON EOS DSLR Camera",
+      "price": 360,
+      "oldPrice": null,
+      "discount": null,
+      "isNew": false,
+      "rating": 4,
+      "reviews": 95,
+      "category": "Camera",
+      "section": "exploreProducts",
+      "colors": [],
+      "images": [
+        "/images/ExploreProducts/camera-1.png",
+        "/images/ExploreProducts/camera-2.png",
+        "/images/ExploreProducts/camera-3.png",
+        "/images/ExploreProducts/camera-4.png"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "ASUS FHD Gaming Laptop",
+      "price": 700,
+      "oldPrice": null,
+      "discount": null,
+      "isNew": false,
+      "rating": 5,
+      "reviews": 325,
+      "category": "Computers",
+      "section": "exploreProducts",
+      "colors": [],
+      "images": [
+        "/images/ExploreProducts/laptop-1.png",
+        "/images/ExploreProducts/laptop-2.png",
+        "/images/ExploreProducts/laptop-3.png",
+        "/images/ExploreProducts/laptop-4.png"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Curology Product Set",
+      "price": 500,
+      "oldPrice": null,
+      "discount": null,
+      "isNew": false,
+      "rating": 4,
+      "reviews": 145,
+      "category": "Beauty",
+      "section": "exploreProducts",
+      "colors": [],
+      "images": [
+        "/images/ExploreProducts/curology-1.png",
+        "/images/ExploreProducts/curology-2.png",
+        "/images/ExploreProducts/curology-3.png",
+        "/images/ExploreProducts/curology-4.png"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Kids Electric Car",
+      "price": 960,
+      "oldPrice": null,
+      "discount": null,
+      "isNew": true,
+      "rating": 5,
+      "reviews": 65,
+      "category": "Toys",
+      "section": "exploreProducts",
+      "colors": ["#FB1314", "#DB4444"],
+      "images": [
+        "/images/ExploreProducts/car-1.png",
+        "/images/ExploreProducts/car-2.png",
+        "/images/ExploreProducts/car-3.png",
+        "/images/ExploreProducts/car-4.png"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Jr. Zoom Soccer Cleats",
+      "price": 1160,
+      "oldPrice": null,
+      "discount": null,
+      "isNew": false,
+      "rating": 5,
+      "reviews": 35,
+      "category": "Sports",
+      "section": "exploreProducts",
+      "colors": ["#EEFF61", "#DB4444"],
+      "images": [
+        "/images/ExploreProducts/cleats-1.png",
+        "/images/ExploreProducts/cleats-2.png",
+        "/images/ExploreProducts/cleats-3.png",
+        "/images/ExploreProducts/cleats-4.png"
+      ]
+    },
+    {
+      "id": 15,
+      "title": "GP11 Shooter USB Gamepad",
+      "price": 660,
+      "oldPrice": null,
+      "discount": null,
+      "isNew": true,
+      "rating": 4.5,
+      "reviews": 55,
+      "category": "Gaming",
+      "section": "exploreProducts",
+      "colors": ["#000000", "#DB4444"],
+      "images": [
+        "/images/ExploreProducts/gamepad2-1.png",
+        "/images/ExploreProducts/gamepad2-2.png",
+        "/images/ExploreProducts/gamepad2-3.png",
+        "/images/ExploreProducts/gamepad2-4.png"
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Quilted Satin Jacket",
+      "price": 660,
+      "oldPrice": null,
+      "discount": null,
+      "isNew": false,
+      "rating": 4.5,
+      "reviews": 55,
+      "category": "Fashion",
+      "section": "exploreProducts",
+      "colors": ["#184A48", "#DB4444"],
+      "images": [
+        "/images/ExploreProducts/jacket-1.png",
+        "/images/ExploreProducts/jacket-2.png",
+        "/images/ExploreProducts/jacket-3.png",
+        "/images/ExploreProducts/jacket-4.png"
+      ]
+    }
+  ]
+}
