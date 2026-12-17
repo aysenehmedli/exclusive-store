@@ -2,7 +2,7 @@
   "products": [
     {
       "id": 1,
-      "title": "HAVIT HV-G92 Gamepad",
+      "title": "Gamepad Sony Playstation 5 DualSense Techno Red",
       "price": 120,
       "oldPrice": 160,
       "discount": 40,
@@ -13,15 +13,16 @@
       "section": "flashSales",
       "colors": [],
       "images": [
-        "/images/FlashSales/gamepad-1.png",
-        "/images/FlashSales/gamepad-2.png",
-        "/images/FlashSales/gamepad-3.png",
-        "/images/FlashSales/gamepad-4.png"
+        "https://strgimgr.umico.az/img/product/840/59d80e9c-4790-4e77-bf59-0f8a9ce0b4bd.jpeg",
+        "https://strgimgr.umico.az/img/product/840/d497552f-c141-4243-8df8-029130cba470.jpeg",
+        "https://strgimgr.umico.az/img/product/840/4eb939b9-d570-4055-8908-2ac781b1aa7a.jpeg",
+        "https://strgimgr.umico.az/img/product/840/a67422b8-1ab2-4bf5-a519-1fdd45665cbc.jpeg",
+        "https://strgimgr.umico.az/img/product/840/7d939e0a-b8df-4e65-9541-9bb528582562.jpeg"
       ]
     },
     {
       "id": 2,
-      "title": "AK-900 Wired Keyboard",
+      "title": "Gaming keyboard Asus TUF Gaming K3 Gen II Black (90MP0390-BKRA01)",
       "price": 960,
       "oldPrice": 1160,
       "discount": 35,
@@ -32,15 +33,16 @@
       "section": "flashSales",
       "colors": [],
       "images": [
-        "/images/FlashSales/keyboard-1.png",
-        "/images/FlashSales/keyboard-2.png",
-        "/images/FlashSales/keyboard-3.png",
-        "/images/FlashSales/keyboard-4.png"
+        "https://strgimgr.umico.az/img/product/840/6836a168-0316-4920-a58b-2ac8555ee6d9.jpeg",
+        "https://strgimgr.umico.az/img/product/840/323baf09-0952-4f03-9086-ee95cb055b44.jpeg",
+        "https://strgimgr.umico.az/img/product/840/00cff8e0-af0d-43cb-82b9-3f6d374d2711.jpeg",
+        "https://strgimgr.umico.az/img/product/840/07bfcff3-2d8d-4ff6-86ef-dd275bcc31bf.jpeg",
+        "https://strgimgr.umico.az/img/product/840/ad843bd6-b25f-4377-8c0c-d2b78f038479.jpeg"
       ]
     },
     {
       "id": 3,
-      "title": "IPS LCD Gaming Monitor",
+      "title": "Monitor 26.5\" Asus ROG Strix OLED XG27ACDNG (90LM0AN0-B01970)",
       "price": 370,
       "oldPrice": 400,
       "discount": 30,
@@ -51,15 +53,16 @@
       "section": "flashSales",
       "colors": [],
       "images": [
-        "/images/FlashSales/monitor-1.png",
-        "/images/FlashSales/monitor-2.png",
-        "/images/FlashSales/monitor-3.png",
-        "/images/FlashSales/monitor-4.png"
+        "https://strgimgr.umico.az/img/product/840/9b5900f7-da98-45dd-881a-82de19ed04fe.jpeg",
+        "https://strgimgr.umico.az/img/product/840/35035308-e5ce-43bc-a40a-c4fc049893e4.jpeg",
+        "https://strgimgr.umico.az/img/product/840/8f5718f1-47e8-4231-8bfb-72ced7f00972.jpeg",
+        "https://strgimgr.umico.az/img/product/840/c3bfd408-050e-46b9-82cf-23c60353256c.jpeg",
+        "https://strgimgr.umico.az/img/product/840/30dc15d9-608f-480b-a319-f0c5ac8b408a.jpeg"
       ]
     },
     {
       "id": 4,
-      "title": "S-Series Comfort Chair",
+      "title": "Chair JYSK Adslev, 59x60x80 cm, beige/oak, 2 pieces",
       "price": 375,
       "oldPrice": 400,
       "discount": 25,
@@ -70,15 +73,16 @@
       "section": "flashSales",
       "colors": [],
       "images": [
-        "/images/FlashSales/chair-1.png",
-        "/images/FlashSales/chair-2.png",
-        "/images/FlashSales/chair-3.png",
-        "/images/FlashSales/chair-4.png"
+        "https://strgimgr.umico.az/sized/840/401015-93ef22ec6b4cced084bf549d922dd329.jpg",
+        "https://strgimgr.umico.az/sized/840/401015-945c8a6416ce279005d507ad0fccb3b9.jpg",
+        "https://strgimgr.umico.az/sized/840/401015-2567a41c15d4c174382b988e4372bdf4.jpg",
+        "https://strgimgr.umico.az/sized/840/401015-a296614c822d0e3caa6daad66da9cbaf.jpg",
+        "https://strgimgr.umico.az/sized/840/401015-dd351a9f97cc9cf48786dcfd01dfc9c1.jpg"
       ]
     },
     {
       "id": 5,
-      "title": "The north coat",
+      "title": "Women's hoodie Joma",
       "price": 260,
       "oldPrice": 360,
       "discount": null,
@@ -89,15 +93,16 @@
       "section": "bestSelling",
       "colors": [],
       "images": [
-        "/images/BestSelling/coat-1.png",
-        "/images/BestSelling/coat-2.png",
-        "/images/BestSelling/coat-3.png",
-        "/images/BestSelling/coat-4.png"
+        "https://strgimgr.umico.az/img/product/840/97ac0cd1-8ba7-443c-94a8-84808ed04901.jpeg",
+        "https://strgimgr.umico.az/img/product/840/a8b7898f-21f6-4aa9-b856-eef9007e430f.jpeg",
+        "https://strgimgr.umico.az/img/product/840/7156e3fe-95df-4dbf-9e06-b854bc2844ad.jpeg",
+        "https://strgimgr.umico.az/img/product/840/97ac0cd1-8ba7-443c-94a8-84808ed04901.jpeg",
+        "https://strgimgr.umico.az/img/product/840/38080020-83dd-4b0f-896f-dad6d2657790.jpeg"
       ]
     },
     {
       "id": 6,
-      "title": "Gucci duffle bag",
+      "title": "Cross-body bag Guess Melinda Pattern Tote Bag",
       "price": 960,
       "oldPrice": 1160,
       "discount": null,
@@ -108,15 +113,16 @@
       "section": "bestSelling",
       "colors": [],
       "images": [
-        "/images/BestSelling/bag-1.png",
-        "/images/BestSelling/bag-2.png",
-        "/images/BestSelling/bag-3.png",
-        "/images/BestSelling/bag-4.png"
+        "https://strgimgr.umico.az/img/product/840/8b99c07f-0ff7-44d4-8a78-1d941fda4f5f.jpeg",
+        "https://strgimgr.umico.az/img/product/840/83a8d46c-e811-4cf8-b295-7f138c0384da.jpeg",
+        "https://strgimgr.umico.az/img/product/840/515d9266-ebc9-421c-93b5-052a998a0169.jpeg",
+        "https://strgimgr.umico.az/img/product/840/a816030f-c5d2-4e13-b139-4f824ace8b11.jpeg",
+        "https://strgimgr.umico.az/img/product/840/3ea90c87-1e90-4b30-9da4-5dbed287abb7.jpeg"
       ]
     },
     {
       "id": 7,
-      "title": "RGB liquid CPU Cooler",
+      "title": "Kuler Thermaltake UX400 ARGB White Air cooler CL-P143-AL12SW-A, Universal, 240 W",
       "price": 160,
       "oldPrice": 170,
       "discount": null,
@@ -127,15 +133,16 @@
       "section": "bestSelling",
       "colors": [],
       "images": [
-        "/images/BestSelling/cooler-1.png",
-        "/images/BestSelling/cooler-2.png",
-        "/images/BestSelling/cooler-3.png",
-        "/images/BestSelling/cooler-4.png"
+        "https://strgimgr.umico.az/img/product/840/348e277c-826f-42b2-878f-fe97cdb4f16a.jpeg",
+        "https://strgimgr.umico.az/img/product/840/4328c84f-0177-4f94-9e05-35b70244fa4c.jpeg",
+        "https://strgimgr.umico.az/img/product/840/54f9c27d-ca9f-481a-a11e-749244e8d06a.jpeg",
+        "https://strgimgr.umico.az/img/product/840/437b692a-f770-4c6b-a342-7f62bd9b66aa.jpeg",
+        "https://strgimgr.umico.az/img/product/840/2927ad81-f34e-4463-8734-ca177b73e23a.jpeg"
       ]
     },
     {
       "id": 8,
-      "title": "Small BookSelf",
+      "title": "Bookshelf Elegant Wood ZARR247",
       "price": 360,
       "oldPrice": null,
       "discount": null,
@@ -146,10 +153,11 @@
       "section": "bestSelling",
       "colors": [],
       "images": [
-        "/images/BestSelling/bookshelf-1.png",
-        "/images/BestSelling/bookshelf-2.png",
-        "/images/BestSelling/bookshelf-3.png",
-        "/images/BestSelling/bookshelf-4.png"
+        "https://strgimgr.umico.az/img/product/840/4aa5a12b-c8da-42ea-9ea9-e0bcc936c916.jpeg",
+        "https://strgimgr.umico.az/img/product/840/b6d0c86e-0710-440c-9dc8-e2206f57179e.jpeg",
+        "https://strgimgr.umico.az/img/product/840/68146f9f-ae32-4907-a6bc-35d798dead49.jpeg",
+        "https://strgimgr.umico.az/img/product/840/935129d4-486d-4c83-bc3c-c64bf39d8bc9.jpeg",
+        "https://strgimgr.umico.az/img/product/840/b8118513-d8ef-4c04-b741-30a0799aef18.jpeg"
       ]
     },
     {
@@ -165,15 +173,16 @@
       "section": "exploreProducts",
       "colors": [],
       "images": [
-        "/images/ExploreProducts/dogfood-1.png",
-        "/images/ExploreProducts/dogfood-2.png",
-        "/images/ExploreProducts/dogfood-3.png",
-        "/images/ExploreProducts/dogfood-4.png"
+        "https://strgimgr.umico.az/img/product/840/95ee7bf1-5234-4899-91a2-03aa8a095ee6.jpeg",
+        "https://strgimgr.umico.az/sized/840/676084-3fde4fed14ea01d9e81ee08a96085e7d.jpg",
+        "https://strgimgr.umico.az/img/product/840/dc058bd6-c6a0-4863-b03e-a29eaa7229ee.jpeg",
+        "https://strgimgr.umico.az/sized/840/94969-c6fbf85ab620e4a2e6145797ae7d609c.jpg",
+        "https://strgimgr.umico.az/sized/840/1019416-86dd053182366a657f38dbfdc4380012.jpg"
       ]
     },
     {
       "id": 10,
-      "title": "CANON EOS DSLR Camera",
+      "title": "Camera Canon PowerShot SX70 HS Black",
       "price": 360,
       "oldPrice": null,
       "discount": null,
@@ -184,15 +193,16 @@
       "section": "exploreProducts",
       "colors": [],
       "images": [
-        "/images/ExploreProducts/camera-1.png",
-        "/images/ExploreProducts/camera-2.png",
-        "/images/ExploreProducts/camera-3.png",
-        "/images/ExploreProducts/camera-4.png"
+        "https://strgimgr.umico.az/sized/840/717614-f6655af2ddb5ab844c9dabae14345a49.jpg",
+        "https://strgimgr.umico.az/sized/840/717614-5da3f81b7a0b2c262789f7352a11853d.jpg",
+        "https://strgimgr.umico.az/sized/840/717614-4c8daab9623c73d8e2851220981967d8.jpg",
+        "https://strgimgr.umico.az/sized/840/717614-f6655af2ddb5ab844c9dabae14345a49.jpg",
+        "https://strgimgr.umico.az/sized/840/717614-e74f1bfb59f440d1bfa8f5bec398e94b.jpg"
       ]
     },
     {
       "id": 11,
-      "title": "ASUS FHD Gaming Laptop",
+      "title": "Notebook Lenovo V15 G4 IRU 15.6\" Intel Core i5-13420H 8GB/256GB SSD Black (83A10097RU)",
       "price": 700,
       "oldPrice": null,
       "discount": null,
@@ -203,15 +213,16 @@
       "section": "exploreProducts",
       "colors": [],
       "images": [
-        "/images/ExploreProducts/laptop-1.png",
-        "/images/ExploreProducts/laptop-2.png",
-        "/images/ExploreProducts/laptop-3.png",
-        "/images/ExploreProducts/laptop-4.png"
+        "https://strgimgr.umico.az/sized/840/751014-71753abd665670661be1fff528738447.jpg",
+        "https://strgimgr.umico.az/sized/840/751014-551bb3d23fac4092578a2b5385ad3671.jpg",
+        "https://strgimgr.umico.az/sized/840/751014-684e8277ce1d80de227652d5dfd35223.jpg",
+        "https://strgimgr.umico.az/sized/840/751014-78e1fa49b3a066d08e5307e8415f147f.jpg",
+        "https://strgimgr.umico.az/sized/840/751014-5cd8b600fc749fdeb0846e29e85b0eac.jpg"
       ]
     },
     {
       "id": 12,
-      "title": "Curology Product Set",
+      "title": "Cosmetic set for care Forever Living Products Logic by Forever 3-Step Skin Care ",
       "price": 500,
       "oldPrice": null,
       "discount": null,
@@ -222,10 +233,11 @@
       "section": "exploreProducts",
       "colors": [],
       "images": [
-        "/images/ExploreProducts/curology-1.png",
-        "/images/ExploreProducts/curology-2.png",
-        "/images/ExploreProducts/curology-3.png",
-        "/images/ExploreProducts/curology-4.png"
+        "https://strgimgr.umico.az/img/product/840/750089f2-7ae5-44ee-9239-2d346754060a.jpeg",
+        "https://strgimgr.umico.az/img/product/840/03143602-2263-46cb-84de-5b4bda10458c.jpeg",
+        "https://strgimgr.umico.az/img/product/840/b7057a95-d74a-48fa-ab09-d21f3d714915.jpeg",
+        "https://strgimgr.umico.az/img/product/840/227bb47f-97b1-40c5-a6ea-6780aae6138c.jpeg",
+        "https://strgimgr.umico.az/img/product/840/bd77f67e-fea5-4929-9e8e-6e1cae877f20.jpeg"
       ]
     },
     {
@@ -241,15 +253,16 @@
       "section": "exploreProducts",
       "colors": ["#FB1314", "#DB4444"],
       "images": [
-        "/images/ExploreProducts/car-1.png",
-        "/images/ExploreProducts/car-2.png",
-        "/images/ExploreProducts/car-3.png",
-        "/images/ExploreProducts/car-4.png"
+        "https://strgimgr.umico.az/img/product/840/6a13b666-9a34-4e2a-8e26-257de2335d74.jpeg",
+        "https://strgimgr.umico.az/img/product/840/47d32702-2edf-40f1-8525-e18971fb6db9.jpeg",
+        "https://strgimgr.umico.az/img/product/840/054c6b11-f9e4-46a4-a0c1-4c898b0effd7.jpeg",
+        "https://strgimgr.umico.az/img/product/840/c532f938-0ac3-475d-bfaf-b0f4a7bf9283.jpeg",
+        "https://strgimgr.umico.az/img/product/840/e27d2516-fd33-4b4c-9dd3-4aead4df2a97.jpeg"
       ]
     },
     {
       "id": 14,
-      "title": "Jr. Zoom Soccer Cleats",
+      "title": "BOOTS NIKE MAGISTA X FINALE FUTSAL 45",
       "price": 1160,
       "oldPrice": null,
       "discount": null,
@@ -260,15 +273,16 @@
       "section": "exploreProducts",
       "colors": ["#EEFF61", "#DB4444"],
       "images": [
-        "/images/ExploreProducts/cleats-1.png",
-        "/images/ExploreProducts/cleats-2.png",
-        "/images/ExploreProducts/cleats-3.png",
-        "/images/ExploreProducts/cleats-4.png"
+        "https://strgimgr.umico.az/img/product/840/0e14a906-9caf-4d56-8b16-568ac360c101.jpeg",
+        "https://strgimgr.umico.az/img/product/840/323da9f9-5033-4898-a398-e148dc4af789.jpeg",
+        "https://strgimgr.umico.az/img/product/840/5feefbe2-ad44-4139-84b1-d887c1763c9d.jpeg",
+        "https://strgimgr.umico.az/img/product/840/0e14a906-9caf-4d56-8b16-568ac360c101.jpeg",
+        "https://strgimgr.umico.az/img/product/840/357acb7e-cfed-46bc-94c7-148974012a6f.jpeg"
       ]
     },
     {
       "id": 15,
-      "title": "GP11 Shooter USB Gamepad",
+      "title": "Gamepad Sony Playstation PS5 DualSense Black",
       "price": 660,
       "oldPrice": null,
       "discount": null,
@@ -279,15 +293,16 @@
       "section": "exploreProducts",
       "colors": ["#000000", "#DB4444"],
       "images": [
-        "/images/ExploreProducts/gamepad2-1.png",
-        "/images/ExploreProducts/gamepad2-2.png",
-        "/images/ExploreProducts/gamepad2-3.png",
-        "/images/ExploreProducts/gamepad2-4.png"
+        "https://strgimgr.umico.az/img/product/840/48f2d7df-820f-485d-acdb-afb9f9bdc14b.jpeg",
+        "https://strgimgr.umico.az/img/product/840/3d9ffb49-88e5-40c3-9f45-84c423615f15.jpeg",
+        "https://strgimgr.umico.az/img/product/840/2f86415e-e8b1-4c66-8085-ffa8c4968235.jpeg",
+        "https://strgimgr.umico.az/img/product/840/b81b7b9d-594c-4c40-87be-4127aed3ce03.jpeg",
+        "https://strgimgr.umico.az/img/product/840/364d0d3e-4e78-4889-a242-46f7b5a5cdd2.jpeg"
       ]
     },
     {
       "id": 16,
-      "title": "Quilted Satin Jacket",
+      "title": "Men's jacket Högert Tanger ",
       "price": 660,
       "oldPrice": null,
       "discount": null,
@@ -298,10 +313,11 @@
       "section": "exploreProducts",
       "colors": ["#184A48", "#DB4444"],
       "images": [
-        "/images/ExploreProducts/jacket-1.png",
-        "/images/ExploreProducts/jacket-2.png",
-        "/images/ExploreProducts/jacket-3.png",
-        "/images/ExploreProducts/jacket-4.png"
+        "https://strgimgr.umico.az/img/product/840/0b33c42e-c067-4dc1-86ae-cd907c7859c3.jpeg",
+        "https://strgimgr.umico.az/img/product/840/e401aeaf-fb93-493c-9824-bf888de03b06.jpeg",
+        "https://strgimgr.umico.az/img/product/840/0b33c42e-c067-4dc1-86ae-cd907c7859c3.jpeg",
+        "https://strgimgr.umico.az/img/product/840/b7fe71ce-1d45-48e1-b283-4185c8e9e5f2.jpeg",
+        "https://strgimgr.umico.az/img/product/840/50f1d73d-1266-4047-bbfa-27713364cdac.jpeg"
       ]
     }
   ]
