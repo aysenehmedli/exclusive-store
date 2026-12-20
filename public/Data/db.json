@@ -3,6 +3,7 @@
     {
       "id": 1,
       "title": "Gamepad Sony Playstation 5 DualSense Techno Red",
+      "description": "Sony PlayStation 5 DualSense wireless controller in striking Techno Red. Features immersive haptic feedback, dynamic adaptive triggers, and a built-in microphone for next-gen gaming precision and comfort.",
       "price": 120,
       "oldPrice": 160,
       "discount": 40,
@@ -23,6 +24,7 @@
     {
       "id": 2,
       "title": "Gaming keyboard Asus TUF Gaming K3 Gen II Black (90MP0390-BKRA01)",
+      "description": "Compact Asus TUF Gaming K3 Gen II mechanical keyboard with IP57 water and dust resistance. Built with optical-mechanical RGB switches, silicone-gasket mount design, and detachable top cover for quiet, responsive gameplay.",
       "price": 960,
       "oldPrice": 1160,
       "discount": 35,
@@ -43,6 +45,7 @@
     {
       "id": 3,
       "title": "Monitor 26.5\" Asus ROG Strix OLED XG27ACDNG (90LM0AN0-B01970)",
+      "description": "26.5-inch QHD QD-OLED gaming monitor delivering ultra-smooth motion and vibrant, true-to-life contrast. Engineered with a custom heatsink for durability, ultra-fast response time, and rich HDR visuals for competitive play.",
       "price": 370,
       "oldPrice": 400,
       "discount": 30,
@@ -63,6 +66,7 @@
     {
       "id": 4,
       "title": "Chair JYSK Adslev, 59x60x80 cm, beige/oak, 2 pieces",
+      "description": "Set of two JYSK Adslev dining chairs blending soft beige fabric upholstery with solid oak legs. Ergonomically curved backrest and padded seat provide lasting comfort and timeless Scandinavian style for any room.",
       "price": 375,
       "oldPrice": 400,
       "discount": 25,
@@ -83,6 +87,7 @@
     {
       "id": 5,
       "title": "Women's hoodie Joma",
+      "description": "Comfortable women's Joma hoodie crafted from soft, breathable cotton-blend fabric. Features an adjustable drawstring hood, ribbed cuffs, and a relaxed fit ideal for everyday wear, warm-ups, or casual outings.",
       "price": 260,
       "oldPrice": 360,
       "discount": null,
@@ -103,6 +108,7 @@
     {
       "id": 6,
       "title": "Cross-body bag Guess Melinda Pattern Tote Bag",
+      "description": "Stylish Guess Melinda cross-body tote bag featuring the signature patterned exterior and polished hardware. Offers a spacious interior compartment, secure zip closure, and adjustable strap for effortless day-to-night versatility.",
       "price": 960,
       "oldPrice": 1160,
       "discount": null,
@@ -123,6 +129,7 @@
     {
       "id": 7,
       "title": "Kuler Thermaltake UX400 ARGB White Air cooler CL-P143-AL12SW-A, Universal, 240 W",
+      "description": "Thermaltake UX400 ARGB White universal CPU air cooler rated up to 240W TDP. Equipped with high-efficiency heat pipes and customizable addressable RGB lighting to keep your system cool, quiet, and visually sharp.",
       "price": 160,
       "oldPrice": 170,
       "discount": null,
@@ -143,6 +150,7 @@
     {
       "id": 8,
       "title": "Bookshelf Elegant Wood ZARR247",
+      "description": "Modern Elegant Wood ZARR247 bookshelf designed to organize books, decor, and everyday essentials. Built with sturdy engineered wood and clean geometric lines that seamlessly complement living rooms, studies, or home offices.",
       "price": 360,
       "oldPrice": null,
       "discount": null,
@@ -163,6 +171,7 @@
     {
       "id": 9,
       "title": "Breed Dry Dog Food",
+      "description": "Nutrient-rich dry dog food formulated to support healthy digestion, strong immunity, and a shiny coat. Packed with balanced proteins, essential vitamins, and minerals tailored for your dog's daily energy and vitality.",
       "price": 100,
       "oldPrice": null,
       "discount": null,
@@ -183,6 +192,7 @@
     {
       "id": 10,
       "title": "Camera Canon PowerShot SX70 HS Black",
+      "description": "Versatile Canon PowerShot SX70 HS bridge camera with a powerful 65x optical zoom and 4K video recording. Features a 20.3MP CMOS sensor, optical image stabilization, and built-in Wi-Fi for capturing crisp shots from any distance.",
       "price": 360,
       "oldPrice": null,
       "discount": null,
@@ -203,6 +213,7 @@
     {
       "id": 11,
       "title": "Notebook Lenovo V15 G4 IRU 15.6\" Intel Core i5-13420H 8GB/256GB SSD Black (83A10097RU)",
+      "description": "Lenovo V15 G4 IRU 15.6-inch laptop powered by a 13th Gen Intel Core i5-13420H processor, 8GB RAM, and fast 256GB SSD storage. Reliable, sleek, and built for smooth multitasking in business, study, or everyday use.",
       "price": 700,
       "oldPrice": null,
       "discount": null,
@@ -223,6 +234,7 @@
     {
       "id": 12,
       "title": "Cosmetic set for care Forever Living Products Logic by Forever 3-Step Skin Care ",
+      "description": "Forever Living Logic 3-Step Skin Care set combining aloe-based formulas to cleanse, balance, and hydrate your skin. Gentle enough for daily use, leaving your complexion refreshed, nourished, and naturally radiant.",
       "price": 500,
       "oldPrice": null,
       "discount": null,
@@ -243,6 +255,7 @@
     {
       "id": 13,
       "title": "Kids Electric Car",
+      "description": "Battery-powered kids electric ride-on car with realistic LED lights, smooth steering, and a comfortable safety-belted seat. Designed for fun and safe outdoor adventures with easy pedal control and durable wheels.",
       "price": 960,
       "oldPrice": null,
       "discount": null,
@@ -251,7 +264,10 @@
       "reviews": 65,
       "category": "Toys",
       "section": "exploreProducts",
-      "colors": ["#FB1314", "#DB4444"],
+      "colors": [
+        "#FB1314",
+        "#DB4444"
+      ],
       "images": [
         "https://strgimgr.umico.az/img/product/840/6a13b666-9a34-4e2a-8e26-257de2335d74.jpeg",
         "https://strgimgr.umico.az/img/product/840/47d32702-2edf-40f1-8525-e18971fb6db9.jpeg",
@@ -263,6 +279,7 @@
     {
       "id": 14,
       "title": "BOOTS NIKE MAGISTA X FINALE FUTSAL 45",
+      "description": "Nike Magista X Finale futsal boots engineered for close ball control and quick agility on indoor courts. Features a textured synthetic upper, cushioned midsole, and non-marking rubber outsole for reliable traction.",
       "price": 1160,
       "oldPrice": null,
       "discount": null,
@@ -271,7 +288,10 @@
       "reviews": 35,
       "category": "Sports",
       "section": "exploreProducts",
-      "colors": ["#EEFF61", "#DB4444"],
+      "colors": [
+        "#EEFF61",
+        "#DB4444"
+      ],
       "images": [
         "https://strgimgr.umico.az/img/product/840/0e14a906-9caf-4d56-8b16-568ac360c101.jpeg",
         "https://strgimgr.umico.az/img/product/840/323da9f9-5033-4898-a398-e148dc4af789.jpeg",
@@ -283,6 +303,7 @@
     {
       "id": 15,
       "title": "Gamepad Sony Playstation PS5 DualSense Black",
+      "description": "Sony PlayStation 5 DualSense controller in sleek Midnight Black. Combines responsive haptic feedback, adaptive triggers, ergonomic grips, and wireless Bluetooth connectivity for an immersive gaming experience on PS5 and PC.",
       "price": 660,
       "oldPrice": null,
       "discount": null,
@@ -291,7 +312,10 @@
       "reviews": 55,
       "category": "Gaming",
       "section": "exploreProducts",
-      "colors": ["#000000", "#DB4444"],
+      "colors": [
+        "#000000",
+        "#DB4444"
+      ],
       "images": [
         "https://strgimgr.umico.az/img/product/840/48f2d7df-820f-485d-acdb-afb9f9bdc14b.jpeg",
         "https://strgimgr.umico.az/img/product/840/3d9ffb49-88e5-40c3-9f45-84c423615f15.jpeg",
@@ -303,6 +327,7 @@
     {
       "id": 16,
       "title": "Men's jacket Högert Tanger ",
+      "description": "Durable Högert Tanger men's jacket designed for reliable protection in cool and windy weather. Features reinforced stitching, practical zippered pockets, and a comfortable fit suitable for workwear or everyday outdoor wear.",
       "price": 660,
       "oldPrice": null,
       "discount": null,
@@ -311,7 +336,10 @@
       "reviews": 55,
       "category": "Fashion",
       "section": "exploreProducts",
-      "colors": ["#184A48", "#DB4444"],
+      "colors": [
+        "#184A48",
+        "#DB4444"
+      ],
       "images": [
         "https://strgimgr.umico.az/img/product/840/0b33c42e-c067-4dc1-86ae-cd907c7859c3.jpeg",
         "https://strgimgr.umico.az/img/product/840/e401aeaf-fb93-493c-9824-bf888de03b06.jpeg",
