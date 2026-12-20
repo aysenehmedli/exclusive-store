@@ -6,7 +6,6 @@ const Detail = () => {
   return (
     <div className='mx-[8%]'>
       <ProductDetail />
-      <SimilarProducts/>
     </div>
   )
 }
