@@ -2,9 +2,10 @@ import React from "react";
 import { FaRegStar, FaStar, FaStarHalfAlt } from "react-icons/fa";
 
 import { IoEyeOutline, IoHeartOutline } from "react-icons/io5";
-import { Link } from "react-router-dom"
+import { Link, useNavigate } from "react-router-dom"
 
 const Card = ({ item }) => {
+  const navigate = useNavigate()
   return (
     <div className="w-[270px] flex flex-col gap-[10px] group font-[Poppins]">
       <div className="bg-[#F5F5F5] h-[250px] flex justify-center items-center rounded-[4px] relative">
@@ -18,11 +19,11 @@ const Card = ({ item }) => {
           <button className="w-[34px] h-[34px] bg-[#fff] rounded-[50%] text-black flex items-center justify-center hover:bg-[#DB4444] hover:text-[#fff] transition-[1s] cursor-pointer">
             <IoHeartOutline className="text-[22px]" />
           </button>
-          <Link to={`/detail/${item.id}`} title="Detail" className="w-[34px] h-[34px] bg-[#fff] rounded-[50%] text-black flex items-center justify-center hover:bg-[#DB4444] hover:text-[#fff] transition-[1s] cursor-pointer">
+          <Link onClick={()=>navigate(`/product/${item.id}`)} title="Detail" className="w-[34px] h-[34px] bg-[#fff] rounded-[50%] text-black flex items-center justify-center hover:bg-[#DB4444] hover:text-[#fff] transition-[1s] cursor-pointer">
             <IoEyeOutline className="text-[21px]" />
           </Link>
         </div>
-        <Link to={`/detail/${item.id}`} className="w-full h-full flex items-center justify-center ">
+        <Link onClick={()=>navigate(`/product/${item.id}`)} className="w-full h-full flex items-center justify-center ">
           <img src={item.images[0]} alt={item.title} className="w-[190px] h-[180px] object-contain mix-blend-multiply transition-transform duration-200 hover:scale-105" />
         </Link>
         <button className="bg-black absolute bottom-0 w-full text-white py-2 opacity-0 group-hover:opacity-100 transition-[1s] cursor-pointer ">
@@ -61,7 +62,7 @@ const Card = ({ item }) => {
         </div>
         <div className={`flex items-center gap-2 mt-1 ${item.colors && item.colors.length > 0 ? "flex" : "hidden"}`}>
           {item.colors?.map((color) => (
-            <span className="w-5 h-5 rounded-[50%] border-2 p-[2px] flex items-center justify-center cursor-pointer" style={{ borderColor: color }} >
+            <span className="w-5 h-5 rounded-[50%] border-2 p-0.5 flex items-center justify-center cursor-pointer" style={{ borderColor: color }} >
               <span className="w-full h-full rounded-full block" style={{ backgroundColor: color }}></span>
             </span>
           ))}
