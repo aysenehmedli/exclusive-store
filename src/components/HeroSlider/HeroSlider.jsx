@@ -1,8 +1,11 @@
 import React from 'react'
+import PhotoSliderWithDots from './PhotoSliderWithDots/PhotoSliderWithDots'
 
 const HeroSlider = () => {
   return (
-    <div>HeroSlider</div>
+    <>
+    <PhotoSliderWithDots/>
+    </>
   )
 }
 

@@ -18,7 +18,7 @@ const Home = () => {
       <MusicPromoBanner />
       <ExploreProducts />
       <NewArrival />
-      <DeliveryFeatures />
+      <DeliveryFeatures />     
     </div>
   )
 }
