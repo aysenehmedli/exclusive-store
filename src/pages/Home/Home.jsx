@@ -5,7 +5,6 @@ import BrowseCategory from '../../components/BrowseCategory/BrowseCategory'
 import BestSelling from '../../components/BestSelling/BestSelling'
 import MusicPromoBanner from '../../components/MusicPromoBanner/MusicPromoBanner'
 import ExploreProducts from '../../components/ExploreProducts/ExploreProducts'
-import NewArrival from '../../components/NewArrival/NewArrival'
 import DeliveryFeatures from '../../components/DeliveryFeatures/DeliveryFeatures'
 
 const Home = () => {
@@ -17,7 +16,6 @@ const Home = () => {
       <BestSelling />
       <MusicPromoBanner />
       <ExploreProducts />
-      <NewArrival />
       <DeliveryFeatures />     
     </div>
   )
