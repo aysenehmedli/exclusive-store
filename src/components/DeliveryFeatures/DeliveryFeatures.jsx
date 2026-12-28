@@ -1,4 +1,4 @@
-import React from 'react'
+erimport React from 'react'
 import DIMG1 from '../../assets/images/Delivery/Services.png'
 import DIMG2 from '../../assets/images/Delivery/Services (1).png'
 import DIMG3 from '../../assets/images/Delivery/Services (2).png'
