@@ -61,6 +61,7 @@ const MusicPromoBanner = () => {
             <span className='text-[17px] font-bold'>{String(seconds).padStart(2, '0')}</span>
             <span className='text-[12px] relative top-[-5px]'>Seconds</span>
           </div>
+          
 
         </div>
         <button className='absolute left-[82px] top-[423px] w-[171px] h-[56px] bg-[#00FF66] cursor-pointer text-white text-[16px]'>
