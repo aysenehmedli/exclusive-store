@@ -25,7 +25,7 @@ const MusicPromoBanner = () => {
 
 
   return (
-    <section className='relative h-[550px] w-full overflow-hidden bg-black'>
+    <section className='relative h-[550px] w-full overflow-hidden bg-black my-7'>
 
       <div className='relative w-full h-full'>
 

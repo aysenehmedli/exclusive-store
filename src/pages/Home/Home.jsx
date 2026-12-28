@@ -5,8 +5,8 @@ import BrowseCategory from '../../components/BrowseCategory/BrowseCategory'
 import BestSelling from '../../components/BestSelling/BestSelling'
 import MusicPromoBanner from '../../components/MusicPromoBanner/MusicPromoBanner'
 import ExploreProducts from '../../components/ExploreProducts/ExploreProducts'
-import NewArrival from '../../components/NewArrival/NewArrival'
 import DeliveryFeatures from '../../components/DeliveryFeatures/DeliveryFeatures'
+import ScrollToTopButton from '../../components/ScrollToTopButton/ScrollToTopButton'
 
 const Home = () => {
   return (
@@ -17,8 +17,8 @@ const Home = () => {
       <BestSelling />
       <MusicPromoBanner />
       <ExploreProducts />
-      <NewArrival />
-      <DeliveryFeatures />     
+      <DeliveryFeatures />
+      <ScrollToTopButton />
     </div>
   )
 }

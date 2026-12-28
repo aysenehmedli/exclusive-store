@@ -9,6 +9,7 @@ import Tom from "../../assets/About-photos/Tom.png"
 import Emma from "../../assets/About-photos/Emma.png"
 import Will from "../../assets/About-photos/Will.png"
 import { Link } from 'react-router-dom';
+import DeliveryFeatures from '../../components/DeliveryFeatures/DeliveryFeatures';
 const About = () => {
   return (
     <section className='w-[100%] h-[300vh] flex flex-col gap-[60px]'>
@@ -85,6 +86,7 @@ const About = () => {
       </div>
       </div>
       
+      <DeliveryFeatures/>
     </section>
   )
 }
