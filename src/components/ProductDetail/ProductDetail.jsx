@@ -9,37 +9,42 @@ import SimilarProducts from '../SimilarProducts/SimilarProducts';
 
 const ProductDetail = () => {
 
-  const [count,setCount] = useState(1)
-  const [favourite,setFavourite] = useState(false)
-  const [api,setApi] = useState([])
+  const [count, setCount] = useState(1)
+  const [favourite, setFavourite] = useState(false)
+  const [api, setApi] = useState([])
 
 
-  useEffect(()=>{
+  useEffect(() => {
     async function Api() {
       try {
         let res = await fetch("/public/Data/db.json")
         let data = await res.json()
         setApi(data.products)
-        
-        
+
+
       } catch (error) {
         console.log(error);
-        
+
       }
     }
     Api()
-  },[])
+  }, [])
 
-  const {id} = useParams()
-  
+  const { id } = useParams()
+  useEffect(() => {
+    window.scrollTo(0, 0)
+    setCount(1)
+    setFavourite(false)
+  }, [id])
+
 
   if (api.length < 1) {
     return ("Loading")
   }
-  let detail = api.find((x)=>x.id == id)
-  
-  
-  
+  let detail = api.find((x) => x.id == id)
+
+
+
 
 
   return (
@@ -65,17 +70,17 @@ const ProductDetail = () => {
             </div>
             <div className="flex gap-5">
               <div className="flex gap-1 text-[#FFAD33] text-[20px]">
-                  {[1, 2, 3, 4, 5].map((star) => {
-                              if (detail.rating >= star) {
-                                return <FaStar />;
-                              }
-                              else if (detail.rating >= star - 0.5) {
-                                return <FaStarHalfAlt />;
-                              }
-                              else {
-                                return <FaRegStar className="text-gray-300" />;
-                              }
-                            })}
+                {[1, 2, 3, 4, 5].map((star) => {
+                  if (detail.rating >= star) {
+                    return <FaStar />;
+                  }
+                  else if (detail.rating >= star - 0.5) {
+                    return <FaStarHalfAlt />;
+                  }
+                  else {
+                    return <FaRegStar className="text-gray-300" />;
+                  }
+                })}
               </div>
               <div>
                 <span className="font-[Poppins] font-normal text-[14px] opacity-50">({detail.reviews} Reviews)</span>
@@ -94,18 +99,18 @@ const ProductDetail = () => {
             <div className="flex items-center gap-7">
               <p className="font-[Inter] font-normal text-[20px] tracking-[3%] ">Colours: </p>
               <div className="flex gap-2">
-                {detail.colors.length == 0 ? <span className='font-[Inter] text-[18px] text-[#DB4444]'>Single color</span> : detail.colors.map((x)=>{
-                  return <input defaultChecked type="radio" name="color" className="w-5 h-5" style={{accentColor: x}} />
+                {detail.colors.length == 0 ? <span className='font-[Inter] text-[18px] text-[#DB4444]'>Single color</span> : detail.colors.map((x) => {
+                  return <input defaultChecked type="radio" name="color" className="w-5 h-5" style={{ accentColor: x }} />
                 })}
-                
+
               </div>
             </div>
             <div className='flex gap-5'>
               <span className='font-[Inter] font-normal text-[20px] tracking-[3%]'>Size:</span>
               <div className='flex gap-3'>
-                <label  className='w-8 h-8 border border-black/50 rounded-sm flex justify-center items-center has-checked:bg-[#DB4444] has-checked:border-[#DB4444] has-checked:text-[#FAFAFA]'>
+                <label className='w-8 h-8 border border-black/50 rounded-sm flex justify-center items-center has-checked:bg-[#DB4444] has-checked:border-[#DB4444] has-checked:text-[#FAFAFA]'>
                   <input defaultChecked type="radio" name='size' className='sr-only ' />
-                  <span  className='font-[Poppins] text-[14px] font-medium'>XS</span>
+                  <span className='font-[Poppins] text-[14px] font-medium'>XS</span>
                 </label>
                 <label className='w-8 h-8 border border-black/50 rounded-sm flex justify-center items-center has-checked:bg-[#DB4444] has-checked:border-[#DB4444] has-checked:text-[#FAFAFA]'>
                   <input type="radio" name='size' className='sr-only ' />
@@ -127,27 +132,27 @@ const ProductDetail = () => {
             </div>
             <div className='flex gap-4'>
               <div className='flex'>
-                <button onClick={()=>setCount(count-1)} disabled={count <= 1}  className='flex items-center justify-center w-10 border rounded-l-sm h-11 border-black/50 text-[30px] cursor-pointer hover:bg-[#DB4444] hover:border-[#DB4444] hover:text-white'><FiMinus /></button>
+                <button onClick={() => setCount(count - 1)} disabled={count <= 1} className='flex items-center justify-center w-10 border rounded-l-sm h-11 border-black/50 text-[30px] cursor-pointer hover:bg-[#DB4444] hover:border-[#DB4444] hover:text-white'><FiMinus /></button>
                 <span className='font-[Poppins] font-medium text-[20px] flex items-center justify-center w-20  border-y h-11 border-black/50'>{count}</span>
-                <button onClick={()=>setCount(count+1)} className='flex items-center justify-center w-10 border rounded-r-sm h-11 border-black/50 text-[30px] cursor-pointer hover:bg-[#DB4444] hover:border-[#DB4444] hover:text-white'><FiPlus /></button>
+                <button onClick={() => setCount(count + 1)} className='flex items-center justify-center w-10 border rounded-r-sm h-11 border-black/50 text-[30px] cursor-pointer hover:bg-[#DB4444] hover:border-[#DB4444] hover:text-white'><FiPlus /></button>
               </div>
               <div>
                 <button className='w-41.25 h-11 rounded-sm border-none bg-[#DB4444] font-[Poppins] font-medium text-[16px] text-[#FAFAFA] cursor-pointer'>Buy Now</button>
               </div>
-              <div onClick={()=>setFavourite(!favourite)} className='flex items-center justify-center border rounded-sm cursor-pointer w-11 h-11 border-black/50'>
-                {favourite ?<IoMdHeart  className='text-[24px] text-[#DB4444]' />:<IoMdHeartEmpty className='text-[24px]' />}
+              <div onClick={() => setFavourite(!favourite)} className='flex items-center justify-center border rounded-sm cursor-pointer w-11 h-11 border-black/50'>
+                {favourite ? <IoMdHeart className='text-[24px] text-[#DB4444]' /> : <IoMdHeartEmpty className='text-[24px]' />}
               </div>
             </div>
             <div>
               <div className='flex h-22.5 w-100 border items-center gap-5 border-black/50 rounded-t-sm'>
-                <TbTruckDelivery className="text-[40px] ml-5"/>
+                <TbTruckDelivery className="text-[40px] ml-5" />
                 <div className='flex flex-col gap-2'>
                   <span className="font-medium font-[Poppins] text-[16px]">Free Delivery</span>
                   <p className='font-medium font-[Poppins] text-[12px] underline'>Enter your postal code for Delivery Availability</p>
                 </div>
               </div>
               <div className='flex h-22.5 w-100 border border-t-0 items-center gap-5 border-black/50 rounded-b-sm'>
-                <BsArrowRepeat  className="text-[40px] ml-5"/>
+                <BsArrowRepeat className="text-[40px] ml-5" />
                 <div className='flex flex-col gap-2'>
                   <span className="font-medium font-[Poppins] text-[16px]">Return Delivery</span>
                   <p className='font-medium font-[Poppins] text-[12px]'>Free 30 Days Delivery Returns. <span className='underline'>Details</span></p>
@@ -160,7 +165,7 @@ const ProductDetail = () => {
         </div>
 
       </section>
-<SimilarProducts detail={detail} />
+      <SimilarProducts detail={detail} />
     </>
   )
 }

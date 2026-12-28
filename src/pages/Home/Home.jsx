@@ -7,7 +7,6 @@ import MusicPromoBanner from '../../components/MusicPromoBanner/MusicPromoBanner
 import ExploreProducts from '../../components/ExploreProducts/ExploreProducts'
 import NewArrival from '../../components/NewArrival/NewArrival'
 import DeliveryFeatures from '../../components/DeliveryFeatures/DeliveryFeatures'
-import Footer from '../../components/Footer/Footer'
 
 const Home = () => {
   return (
@@ -19,9 +18,7 @@ const Home = () => {
       <MusicPromoBanner />
       <ExploreProducts />
       <NewArrival />
-      <DeliveryFeatures />
-      
-     
+      <DeliveryFeatures />     
     </div>
   )
 }
