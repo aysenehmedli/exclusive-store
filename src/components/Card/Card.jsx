@@ -1,11 +1,13 @@
-import React from "react";
+import React, { useState } from "react";
 import { FaRegStar, FaStar, FaStarHalfAlt } from "react-icons/fa";
 
-import { IoEyeOutline, IoHeartOutline } from "react-icons/io5";
-import { Link, useNavigate } from "react-router-dom"
+import { IoEyeOutline, IoHeart, IoHeartOutline } from "react-icons/io5";
+import { Link, useNavigate } from "react-router-dom";
 
 const Card = ({ item }) => {
-  const navigate = useNavigate()
+  const navigate = useNavigate();
+  const [liked, setLiked] = useState(false);
+
   return (
     <div className="w-[270px] flex flex-col gap-[10px] group font-[Poppins]">
       <div className="bg-[#F5F5F5] h-[250px] flex justify-center items-center rounded-[4px] relative">
@@ -16,8 +18,19 @@ const Card = ({ item }) => {
           NEW
         </span>
         <div className="absolute top-3 right-3 flex flex-col gap-2">
-          <button className="w-[34px] h-[34px] bg-[#fff] rounded-[50%] text-black flex items-center justify-center hover:bg-[#DB4444] hover:text-[#fff] transition-[1s] cursor-pointer">
-            <IoHeartOutline className="text-[22px]" />
+          <button
+            type="button"
+            onClick={() => setLiked((prev) => !prev)}
+            className="w-[34px] h-[34px] bg-[#fff] rounded-[50%] text-black flex items-center justify-center cursor-pointer group/heart"
+          >
+            {liked ? (
+              <IoHeart className="text-[22px] text-[#DB4444]" />
+            ) : (
+              <>
+                <IoHeartOutline className="text-[22px] group-hover/heart:hidden" />
+                <IoHeart className="text-[22px] text-[#DB4444] hidden group-hover/heart:block" />
+              </>
+            )}
           </button>
           <Link onClick={()=>navigate(`/product/${item.id}`)} title="Detail" className="w-[34px] h-[34px] bg-[#fff] rounded-[50%] text-black flex items-center justify-center hover:bg-[#DB4444] hover:text-[#fff] transition-[1s] cursor-pointer">
             <IoEyeOutline className="text-[21px]" />

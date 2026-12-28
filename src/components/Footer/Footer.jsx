@@ -75,17 +75,17 @@ const Footer = () => {
               </div>
             </div>
 
- <div className='flex justify-center mt-3'>
-    <div className='w-42 h-6  flex justify-between'>
-              <img src={FV} alt="" />
-              <img src={Tw} alt="" />
-              <img src={IG} alt="" />
-              <img src={IN} alt="" />
+            <div className='flex justify-center mt-3'>
+              <div className='w-42 h-6  flex justify-between'>
+                <img src={FV} alt="" />
+                <img src={Tw} alt="" />
+                <img src={IG} alt="" />
+                <img src={IN} alt="" />
+
+              </div>
 
             </div>
 
- </div>
-          
           </div>
 
 
@@ -94,8 +94,8 @@ const Footer = () => {
 
 
         <div className='w-full h-[40px] bg-black border-t border-white/9 flex justify-center items-center gap-2'>
-<img src={Curukcu} alt="" className='opacity-25' />
-        <h1 className='text-[#F9F9F933] '>Copyright Rimel 2022. All right reserved</h1>
+          <img src={Curukcu} alt="" className='opacity-25' />
+          <h1 className='text-[#F9F9F933] '>Copyright Rimel 2022. All right reserved</h1>
         </div>
 
 
