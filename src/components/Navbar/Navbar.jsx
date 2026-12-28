@@ -13,7 +13,7 @@ const Navbar = () => {
           <ul className='flex gap-[48px] text-[16px] font-normal leading-[24px]'>
             <li className='border-b-1 border-[#7d7d7dbe]'><Link to={'/'}>Home</Link></li>
             <li><Link to={'/'}>Contact</Link></li>
-            <li><Link to={'/'}>About</Link></li>
+            <li><Link to={'/about'}>About</Link></li>
             <li><Link to={'/'}>Sign Up</Link></li>
           </ul>
         </nav>
