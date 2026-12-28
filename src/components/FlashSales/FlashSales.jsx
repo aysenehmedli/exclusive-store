@@ -32,7 +32,7 @@ const FlashSales = () => {
 
     <section className="py-10 px-0">
 
-      <div className='w-[800px] h-[150px] flex gap-[15px] items-center ml-[10px]'>
+      <div className='w-[800px] h-[150px] flex gap-[15px] items-center ml-[10px] mb-[18px]'>
         <div className='w-[600px] h-[120px] flex flex-col '>
           <div className="w-[130px] h-[50px] flex gap-[15px] ">
             <div className="w-[25px] h-[50px] bg-[#DB4444] border-[none] rounded-[6px]"></div>
@@ -65,7 +65,7 @@ const FlashSales = () => {
           <Card item={item} />
         ))}
       </div>
-      <div className="flex justify-center items-center mt-[30px]">
+      <div className="flex justify-center items-center mt-[60px] ">
         <button className="w-[230px] h-[56px] bg-[#DB4444] rounded-[4px] border-[none] text-[white]">View All Products</button>
       </div>
 

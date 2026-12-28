@@ -7,7 +7,7 @@ const DeliveryFeatures = () => {
   return (
     <>
       <div className='w-full h-110  flex justify-center items-center'>
-        <div className='w-[74%] h-[36.5%] b flex justify-between'>
+        <div className='w-[79%] h-[36.5%] b flex justify-between'>
           <div className='w-[29%] h-full flex items-center  flex-col gap-5 '>
             <img className=' w-[30%]' src={DIMG1} alt="" />
             <div className='w-full h-[42%] bg-white flex justify-center flex-col items-center gap-2 font-[Poppins]'>

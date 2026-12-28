@@ -99,32 +99,31 @@ const ProductDetail = () => {
             <div className="flex items-center gap-7">
               <p className="font-[Inter] font-normal text-[20px] tracking-[3%] ">Colours: </p>
               <div className="flex gap-2">
-                {detail.colors.length == 0 ? <span className='font-[Inter] text-[18px] text-[#DB4444]'>Single color</span> : detail.colors.map((x) => {
-                  return <input defaultChecked type="radio" name="color" className="w-5 h-5" style={{ accentColor: x }} />
+                {detail.colors.length == 0 ? <span className='font-[Inter] text-[18px] text-[#DB4444]'>Single color</span> : detail.colors.map((x, i) => {
+                  return <input defaultChecked={i == 0} type="radio" name="color" className="w-5 h-5 rounded-full appearance-none cursor-pointer border border-black/20 checked:ring-2 checked:ring-black checked:ring-offset-2" style={{ backgroundColor: x }} />
                 })}
-
               </div>
             </div>
             <div className='flex gap-5'>
               <span className='font-[Inter] font-normal text-[20px] tracking-[3%]'>Size:</span>
               <div className='flex gap-3'>
-                <label className='w-8 h-8 border border-black/50 rounded-sm flex justify-center items-center has-checked:bg-[#DB4444] has-checked:border-[#DB4444] has-checked:text-[#FAFAFA]'>
+                <label className='w-8 h-8 border border-black/50 rounded-sm flex justify-center items-center has-checked:bg-[#DB4444] has-checked:border-[#DB4444] has-checked:text-[#FAFAFA] cursor-pointer'>
                   <input defaultChecked type="radio" name='size' className='sr-only ' />
                   <span className='font-[Poppins] text-[14px] font-medium'>XS</span>
                 </label>
-                <label className='w-8 h-8 border border-black/50 rounded-sm flex justify-center items-center has-checked:bg-[#DB4444] has-checked:border-[#DB4444] has-checked:text-[#FAFAFA]'>
+                <label className='w-8 h-8 border border-black/50 rounded-sm flex justify-center items-center has-checked:bg-[#DB4444] has-checked:border-[#DB4444] has-checked:text-[#FAFAFA] cursor-pointer'>
                   <input type="radio" name='size' className='sr-only ' />
                   <span className='font-[Poppins] text-[14px] font-medium'>S</span>
                 </label>
-                <label className='w-8 h-8 border border-black/50 rounded-sm flex justify-center items-center has-checked:bg-[#DB4444] has-checked:border-[#DB4444] has-checked:text-[#FAFAFA]'>
+                <label className='w-8 h-8 border border-black/50 rounded-sm flex justify-center items-center has-checked:bg-[#DB4444] has-checked:border-[#DB4444] has-checked:text-[#FAFAFA] cursor-pointer' >
                   <input type="radio" name='size' className='sr-only ' />
                   <span className='font-[Poppins] text-[14px] font-medium'>M</span>
                 </label>
-                <label className='w-8 h-8 border border-black/50 rounded-sm flex justify-center items-center has-checked:bg-[#DB4444] has-checked:border-[#DB4444] has-checked:text-[#FAFAFA]'>
+                <label className='w-8 h-8 border border-black/50 rounded-sm flex justify-center items-center has-checked:bg-[#DB4444] has-checked:border-[#DB4444] has-checked:text-[#FAFAFA] cursor-pointer'>
                   <input type="radio" name='size' className='sr-only ' />
                   <span className='font-[Poppins] text-[14px] font-medium'>L</span>
                 </label>
-                <label className='w-8 h-8 border border-black/50 rounded-sm flex justify-center items-center has-checked:bg-[#DB4444] has-checked:border-[#DB4444] has-checked:text-[#FAFAFA]'>
+                <label className='w-8 h-8 border border-black/50 rounded-sm flex justify-center items-center has-checked:bg-[#DB4444] has-checked:border-[#DB4444] has-checked:text-[#FAFAFA] cursor-pointer'>
                   <input type="radio" name='size' className='sr-only ' />
                   <span className='font-[Poppins] text-[14px] font-medium'>XL</span>
                 </label>
